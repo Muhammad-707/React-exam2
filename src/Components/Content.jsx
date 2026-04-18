@@ -20,7 +20,7 @@ import i17 from "../assets/Services (5).png"
 
 import React from 'react'
 import { ArrowRight, ArrowLeft, Plus } from 'lucide-react'
-import Button from "./button"
+import Button from "./Button"
 import Com1 from "./Com(1)"
 import Com2 from "./Com(2)"
 import UserList from "./UserList"
