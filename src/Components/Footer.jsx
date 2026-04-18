@@ -55,7 +55,6 @@ export default function Footer() {
 
         </div>
 
-        {/* Копирайт (обычно добавляется в футер) */}
         <div className='border-t border-gray-800 mt-10 pt-6 text-center text-gray-500 text-[14px]'>
           <p>© Copyright Rimel 2026. All rights reserved</p>
         </div>
